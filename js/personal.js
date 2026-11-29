@@ -82,3 +82,12 @@ window.EINES_RUBAVAL = true;
    d'una línia en surt una tasca o un event. Demanada des de «Possibles
    actualitzacions» (25/11/2026). Veure `js/llibreta.js`. */
 window.EINES_LLIBRETA = true;
+
+/* Aules lliures, Temporitzador i Anàlisi del curs — les tres a Eines.
+   Demanades des de «Possibles actualitzacions» (29/11/2026).
+   El full d'horari de les aules el posa la biblioteca (`AULES_FULL`):
+   aquí no cal res més. Veure `js/aules.js`, `js/temporitzador.js` i
+   `js/analisi.js`. */
+window.EINES_AULES = true;
+window.EINES_TEMPORITZADOR = true;
+window.EINES_ANALISI = true;
